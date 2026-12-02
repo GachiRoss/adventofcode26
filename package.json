@@ -1,14 +1,26 @@
 {
     "name": "adventofcode26",
     "version": "1.0.0",
-    "description": "Advent of Code 2026",
+    "description": "",
+    "homepage": "https://github.com/GachiRoss/adventofcode26#readme",
+    "bugs": {
+        "url": "https://github.com/GachiRoss/adventofcode26/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/GachiRoss/adventofcode26.git"
+    },
     "type": "commonjs",
+    "main": "index.js",
     "scripts": {
-        "start": "tsx day1/index.ts",
+        "start": "tsx day/day1/Index.ts",
+        "start2": "tsx day/day2/Index.ts",
         "build": "tsc",
-        "test": "echo \"No tests configured yet\""
+        "test": "echo \"Error: no test specified\" && exit 1"
     },
     "devDependencies": {
-        "@types/node": "^26.6.11"
+        "@types/node": "^26.6.11",
+        "tsx": "^4.23.15",
+        "typescript": "^7.0.2"
     }
 }
