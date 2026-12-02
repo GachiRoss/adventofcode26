@@ -1,0 +1,14 @@
+{
+    "name": "adventofcode26",
+    "version": "1.0.0",
+    "description": "Advent of Code 2026",
+    "type": "commonjs",
+    "scripts": {
+        "start": "tsx day1/index.ts",
+        "build": "tsc",
+        "test": "echo \"No tests configured yet\""
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.11"
+    }
+}
